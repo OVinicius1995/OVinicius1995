@@ -1,63 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-  <title id="t">Vinícius Oliveira</title>
-  <desc id="d">Desenvolvedor Delphi que constrói agentes de IA com travas de segurança</desc>
-  <defs>
-    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#131c2e"/>
-    </linearGradient>
-    <linearGradient id="destaque" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#e3342f"/>
-      <stop offset="1" stop-color="#f6993f"/>
-    </linearGradient>
-    <pattern id="grade" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
-    </pattern>
-    <style>
-      .fonte { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
-      .mono { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
-      .no { fill: #1b2740; stroke: #3b4c6b; stroke-width: 1.5; }
-      .rotulo { fill: #9fb0cc; font-size: 12px; }
-      .aresta { stroke: #3b4c6b; stroke-width: 1.5; }
-      .humano { fill: #3a2f12; stroke: #d4a72c; stroke-width: 1.5; }
-      .pulso { animation: pulso 2.4s ease-in-out infinite; }
-      @keyframes pulso { 0%, 100% { opacity: 0.35 } 50% { opacity: 1 } }
-    </style>
-  </defs>
-
-  <rect width="1200" height="300" rx="16" fill="url(#fundo)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grade)"/>
-  <rect x="0" y="292" width="1200" height="8" fill="url(#destaque)"/>
-
-  <g class="fonte">
-    <text x="64" y="72" class="mono" fill="#f6993f" font-size="16">begin  // Hello World!</text>
-    <text x="64" y="132" fill="#ffffff" font-size="52" font-weight="700">Vinícius Oliveira</text>
-    <text x="64" y="174" fill="#c9d4e6" font-size="22">Desenvolvedor Delphi · Agentes de IA com travas de segurança</text>
-    <text x="64" y="214" fill="#8a9bb8" font-size="17">Suporte → QA → Desenvolvimento: ferramentas que tornam o trabalho da equipe mais seguro.</text>
-    <text x="64" y="256" class="mono" fill="#f6993f" font-size="16">end;</text>
-  </g>
-
-  <!-- Orquestrador e subagentes: o ponto amarelo é a aprovação humana -->
-  <g transform="translate(930 150)" class="fonte">
-    <g class="aresta">
-      <line x1="0" y1="0" x2="0" y2="-92"/>
-      <line x1="0" y1="0" x2="80" y2="-46"/>
-      <line x1="0" y1="0" x2="80" y2="46"/>
-      <line x1="0" y1="0" x2="0" y2="92"/>
-      <line x1="0" y1="0" x2="-80" y2="46"/>
-      <line x1="0" y1="0" x2="-80" y2="-46"/>
-      <line x1="0" y1="0" x2="160" y2="0"/>
-    </g>
-    <circle cx="0" cy="-92" r="14" class="no"/>
-    <circle cx="80" cy="-46" r="14" class="no"/>
-    <circle cx="80" cy="46" r="14" class="no"/>
-    <circle cx="0" cy="92" r="14" class="no"/>
-    <circle cx="-80" cy="46" r="14" class="no"/>
-    <circle cx="-80" cy="-46" r="14" class="no"/>
-    <circle cx="0" cy="0" r="30" fill="#e3342f" fill-opacity="0.15" stroke="url(#destaque)" stroke-width="2.5"/>
-    <text x="0" y="5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">orq.</text>
-    <circle cx="160" cy="0" r="16" class="humano"/>
-    <circle cx="160" cy="0" r="6" fill="#d4a72c" class="pulso"/>
-    <text x="160" y="36" text-anchor="middle" class="rotulo">aprovação</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="275" viewBox="0 0 1200 275" role="img" aria-labelledby="title desc">
+<title id="title">Vinícius Oliveira — Software Developer</title>
+<desc id="desc">Desenvolvendo soluções para problemas reais. Ideias que se tornam ferramentas e ajudam pessoas.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1c24"/><stop offset="1" stop-color="#0a1220"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1abcad"/><stop offset="1" stop-color="#568bff"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#718fa6" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="275" rx="16" fill="url(#background)"/>
+<rect width="1200" height="275" rx="16" fill="url(#grid)"/>
+<rect x="52" y="53" width="5" height="164" rx="2.5" fill="url(#accent)"/>
+<text x="84" y="88" font-family="Consolas,Menlo,monospace" font-size="17" fill="#65cbbf">software developer / engineering mindset</text>
+<text x="84" y="151" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="700" fill="#f3f8ff">Vinícius Oliveira</text>
+<text x="84" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#c5d6e6">Desenvolvendo soluções para problemas reais.</text>
+<text x="84" y="226" font-family="Consolas,Menlo,monospace" font-size="16" fill="#8eabc0">Delphi · C# / .NET · Automação · IA aplicada</text>
+<!-- Um fluxo coerente com a mensagem do perfil: problema, ideia e solução -->
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+ <text x="998" y="65" font-size="14" fill="#90abbd" letter-spacing="1.5">DA IDEIA À PRÁTICA</text>
+ <rect x="835" y="91" width="94" height="100" rx="11" fill="#132b35" stroke="#347a83" stroke-width="1.5"/>
+ <rect x="946" y="91" width="94" height="100" rx="11" fill="#152d3e" stroke="#487da6" stroke-width="1.5"/>
+ <rect x="1057" y="91" width="94" height="100" rx="11" fill="#183047" stroke="#508fbf" stroke-width="1.5"/>
+ <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.3">
+ <circle cx="882" cy="124" r="13" stroke="#69c8c0"/>
+ <path d="M882 116v10m0 6v1" stroke="#69c8c0"/>
+ <path d="M983 125l10-10 10 10-10 10z" stroke="#83b7fa"/>
+ <path d="M1090 125l8 8 16-17" stroke="#62d9b5"/>
+ </g>
+ <text x="882" y="165" font-size="14" font-weight="600" fill="#d8e8ef">Problema</text>
+ <text x="993" y="165" font-size="14" font-weight="600" fill="#d8e8ef">Ideia</text>
+ <text x="1104" y="165" font-size="14" font-weight="600" fill="#d8e8ef">Solução</text>
+ <path d="M932 140h11m-5-4 5 4-5 4M1043 140h11m-5-4 5 4-5 4" stroke="#78a9bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="993" y="218" font-size="15" fill="#95b7ca">Criar para simplificar.</text>
+</g>
+<rect x="0" y="270" width="1200" height="5" fill="url(#accent)"/>
 </svg>
