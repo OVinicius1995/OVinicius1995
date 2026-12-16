@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+  <title id="t">Trajetória</title>
+  <desc id="d">Suporte técnico, depois QA, depois desenvolvimento Delphi e, hoje, agentes de IA aplicados ao desenvolvimento</desc>
+  <defs>
+    <linearGradient id="linha" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b4c6b"/>
+      <stop offset="1" stop-color="#f6993f"/>
+    </linearGradient>
+    <style>
+      .fonte { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .titulo { fill: #ffffff; font-size: 19px; font-weight: 700; }
+      .texto { fill: #9fb0cc; font-size: 14px; }
+      .etapa { fill: #1b2740; stroke: #3b4c6b; stroke-width: 2; }
+      .atual { fill: #e3342f; fill-opacity: 0.18; stroke: #f6993f; stroke-width: 2.5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="210" rx="16" fill="#0b1220"/>
+  <line x1="150" y1="70" x2="1050" y2="70" stroke="url(#linha)" stroke-width="4" stroke-linecap="round"/>
+
+  <g class="fonte" text-anchor="middle">
+    <circle cx="150" cy="70" r="22" class="etapa"/>
+    <text x="150" y="76" fill="#c9d4e6" font-size="16" font-weight="700">1</text>
+    <text x="150" y="128" class="titulo">Suporte técnico</text>
+    <text x="150" y="152" class="texto">Começo aos 16 anos, como TI</text>
+    <text x="150" y="172" class="texto">de uma faculdade</text>
+
+    <circle cx="450" cy="70" r="22" class="etapa"/>
+    <text x="450" y="76" fill="#c9d4e6" font-size="16" font-weight="700">2</text>
+    <text x="450" y="128" class="titulo">QA</text>
+    <text x="450" y="152" class="texto">Testes, evidências e o olhar</text>
+    <text x="450" y="172" class="texto">de quem procura o defeito</text>
+
+    <circle cx="750" cy="70" r="22" class="etapa"/>
+    <text x="750" y="76" fill="#c9d4e6" font-size="16" font-weight="700">3</text>
+    <text x="750" y="128" class="titulo">Desenvolvimento Delphi</text>
+    <text x="750" y="152" class="texto">ERP legado, Spring4D, Firebird</text>
+    <text x="750" y="172" class="texto">e Clean Code</text>
+
+    <circle cx="1050" cy="70" r="26" class="atual"/>
+    <text x="1050" y="76" fill="#ffffff" font-size="16" font-weight="700">4</text>
+    <text x="1050" y="128" class="titulo">Agentes de IA</text>
+    <text x="1050" y="152" class="texto">Orquestração com aprovação</text>
+    <text x="1050" y="172" class="texto">humana e travas · hoje</text>
+  </g>
+</svg>
