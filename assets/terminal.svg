@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+<title id="title">Terminal da trajetória de Vinícius Oliveira</title>
+<desc id="desc">Uma interface de terminal estilizada com as etapas Suporte Técnico, QA, Desenvolvimento, Engenharia de Software, Pós-graduação em IA em andamento, iniciativa e compartilhamento.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#0a1220"/></linearGradient>
+ <linearGradient id="bar" x1="0" x2="1"><stop stop-color="#19b5a6"/><stop offset="1" stop-color="#4f83ff"/></linearGradient>
+ <style>
+ .mono{font-family:Consolas,Menlo,Monaco,monospace;font-size:18px}
+ .muted{fill:#9cacc2}.bright{fill:#e6effc}.green{fill:#49d6ab}.blue{fill:#74a7ff}.purple{fill:#c79bff}
+ </style>
+</defs>
+<rect x="2" y="2" width="996" height="546" rx="14" fill="url(#bg)" stroke="#326f91" stroke-width="3"/>
+<path d="M16 2H984Q998 2 998 16V52H2V16Q2 2 16 2Z" fill="#172531"/>
+<circle cx="29" cy="27" r="7" fill="#ff6868"/><circle cx="51" cy="27" r="7" fill="#ffd166"/><circle cx="73" cy="27" r="7" fill="#48d597"/>
+<text x="500" y="32" font-size="15" fill="#a6b8c9" text-anchor="middle" font-family="Consolas,Menlo,monospace">vinicius@dev: ~/carreira</text>
+<g class="mono">
+<text x="35" y="94" class="green">➜</text><text x="70" y="94" class="blue">~/carreira</text><text x="204" y="94" class="bright">dotnet run --project MinhaTrajetoria</text>
+<text x="35" y="130" class="muted">Building ViniciusOliveira...</text>
+<text x="35" y="161" class="green">Build succeeded. 0 errors.</text>
+<text x="35" y="200" class="green">✓</text><text x="72" y="200" class="bright">Suporte Técnico</text><text x="370" y="200" class="muted">resolver problemas reais</text>
+<text x="35" y="236" class="green">✓</text><text x="72" y="236" class="bright">Quality Assurance</text><text x="370" y="236" class="muted">olhar crítico sobre software</text>
+<text x="35" y="272" class="green">✓</text><text x="72" y="272" class="bright">Desenvolvimento</text><text x="370" y="272" class="muted">Delphi, C# e .NET</text>
+<text x="35" y="308" class="green">✓</text><text x="72" y="308" class="bright">Engenharia de Software</text><text x="370" y="308" class="muted">graduação concluída</text>
+<text x="35" y="344" class="purple">◉</text><text x="72" y="344" class="bright">Pós em IA Generativa</text><text x="370" y="344" class="purple">em andamento</text>
+<text x="35" y="380" class="green">✓</text><text x="72" y="380" class="bright">Iniciativa &amp; criatividade</text><text x="480" y="380" class="muted">ferramentas sob medida</text>
+<text x="35" y="416" class="green">✓</text><text x="72" y="416" class="bright">Compartilhamento</text><text x="370" y="416" class="muted">soluções gratuitas</text>
+<rect x="35" y="443" width="930" height="5" rx="2.5" fill="#293b50"/><rect x="35" y="443" width="930" height="5" rx="2.5" fill="url(#bar)"/>
+<text x="35" y="481" class="green">6 concluídas</text><text x="227" y="481" class="muted">·</text><text x="251" y="481" class="purple">1 em andamento</text>
+<text x="35" y="518" class="green">➜</text><text x="70" y="518" class="blue">~/carreira</text><rect x="206" y="500" width="11" height="20" fill="#d7e9f5"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
