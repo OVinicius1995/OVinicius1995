@@ -1,12 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="275" viewBox="0 0 1200 275" role="img" aria-labelledby="title desc">
-<title id="title">Vinícius Oliveira</title><desc id="desc">Software Developer: soluções práticas para problemas reais</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1c24"/><stop offset="1" stop-color="#0a1220"/></linearGradient><linearGradient id="accent"><stop stop-color="#1abcad"/><stop offset="1" stop-color="#568bff"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#718fa6" stroke-opacity=".09"/></pattern></defs>
-<rect width="1200" height="275" rx="16" fill="url(#bg)"/><rect width="1200" height="275" rx="16" fill="url(#grid)"/>
+<title id="title">Vinícius Oliveira — Software Developer</title>
+<desc id="desc">Desenvolvendo soluções para problemas reais. Ideias que se tornam ferramentas e ajudam pessoas.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1c24"/><stop offset="1" stop-color="#0a1220"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1abcad"/><stop offset="1" stop-color="#568bff"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#718fa6" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="275" rx="16" fill="url(#background)"/>
+<rect width="1200" height="275" rx="16" fill="url(#grid)"/>
 <rect x="52" y="53" width="5" height="164" rx="2.5" fill="url(#accent)"/>
-<text x="84" y="88" font-family="Consolas,monospace" font-size="17" fill="#65cbbf">software developer / engineering mindset</text>
+<text x="84" y="88" font-family="Consolas,Menlo,monospace" font-size="17" fill="#65cbbf">software developer / engineering mindset</text>
 <text x="84" y="151" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="700" fill="#f3f8ff">Vinícius Oliveira</text>
 <text x="84" y="193" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#c5d6e6">Desenvolvendo soluções para problemas reais.</text>
-<text x="84" y="226" font-family="Consolas,monospace" font-size="16" fill="#8eabc0">Delphi  ·  C# / .NET  ·  Automação  ·  IA aplicada</text>
-<g opacity=".85" stroke-width="3" fill="none"><rect x="915" y="79" width="175" height="118" rx="12" stroke="#31546a"/><path d="M933 116h30l15 15 20-33 21 44 17-18h35" stroke="#50cbb6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1047" cy="75" r="15" fill="#183b4c" stroke="#65b2ef"/><circle cx="1052" cy="204" r="9" fill="#244a55" stroke="#65b2ef"/><path d="M1047 90v28M1052 195l-18-42" stroke="#456b83"/></g>
+<text x="84" y="226" font-family="Consolas,Menlo,monospace" font-size="16" fill="#8eabc0">Delphi · C# / .NET · Automação · IA aplicada</text>
+<!-- Um fluxo coerente com a mensagem do perfil: problema, ideia e solução -->
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+ <text x="998" y="65" font-size="14" fill="#90abbd" letter-spacing="1.5">DA IDEIA À PRÁTICA</text>
+ <rect x="835" y="91" width="94" height="100" rx="11" fill="#132b35" stroke="#347a83" stroke-width="1.5"/>
+ <rect x="946" y="91" width="94" height="100" rx="11" fill="#152d3e" stroke="#487da6" stroke-width="1.5"/>
+ <rect x="1057" y="91" width="94" height="100" rx="11" fill="#183047" stroke="#508fbf" stroke-width="1.5"/>
+ <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.3">
+ <circle cx="882" cy="124" r="13" stroke="#69c8c0"/>
+ <path d="M882 116v10m0 6v1" stroke="#69c8c0"/>
+ <path d="M983 125l10-10 10 10-10 10z" stroke="#83b7fa"/>
+ <path d="M1090 125l8 8 16-17" stroke="#62d9b5"/>
+ </g>
+ <text x="882" y="165" font-size="14" font-weight="600" fill="#d8e8ef">Problema</text>
+ <text x="993" y="165" font-size="14" font-weight="600" fill="#d8e8ef">Ideia</text>
+ <text x="1104" y="165" font-size="14" font-weight="600" fill="#d8e8ef">Solução</text>
+ <path d="M932 140h11m-5-4 5 4-5 4M1043 140h11m-5-4 5 4-5 4" stroke="#78a9bc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="993" y="218" font-size="15" fill="#95b7ca">Criar para simplificar.</text>
+</g>
 <rect x="0" y="270" width="1200" height="5" fill="url(#accent)"/>
 </svg>
